@@ -6,6 +6,6 @@ Welcome to the geode wiki.
     - [Getting Started](https://github.com/dylanaraps/neofetch/wiki/Getting-Started)
     - [Frequently Asked Questions](https://github.com/dylanaraps/neofetch/wiki/Frequently-Asked-Questions)
 
-- **[Information](https://github.com/dylanaraps/neofetch/wiki)**
+- **Information**
     - [Customizing info](https://github.com/dylanaraps/neofetch/wiki/Customizing-Info)
     - [Terminal and Terminal Font Detection](https://github.com/dylanaraps/neofetch/wiki/Terminal-and-Terminal-Font-detection)
