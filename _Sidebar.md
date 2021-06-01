@@ -7,4 +7,3 @@ Welcome to the geode wiki.
 
 - **Information**
     - [Customizing info](https://github.com/dylanaraps/neofetch/wiki/Customizing-Info)
-    - [Terminal and Terminal Font Detection](https://github.com/dylanaraps/neofetch/wiki/Terminal-and-Terminal-Font-detection)
