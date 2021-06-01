@@ -1,5 +1,3 @@
-## Config File
-
 Geodes config file is very simple to read, as it's basically just a declaration of some variables and then a couple functions.
 
 Editing the file should also be fairly simple, as the ascii art is clearly identified, and paired with all of the output coloration.
