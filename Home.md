@@ -1,5 +1,4 @@
 Welcome to the geode wiki.
-
 - **[Home](https://github.com/dylanaraps/neofetch/wiki)**
 - **General**
     - [Installation](https://github.com/dylanaraps/neofetch/wiki/Installation)
