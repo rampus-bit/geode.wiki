@@ -3,9 +3,6 @@
 Editing the file should also be fairly simple, as the ascii art is clearly identified, and paired with all of the output coloration.
 
 ```
-Config file as of v1.1.0
-```
-```
 #!/bin/bash
 #Script by Alden Garcia
 #Version 1.0.0
